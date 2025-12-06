@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our portfolio of successful projects: web applications, mobile apps, and digital solutions.">
+    <title>Portfolio - TechFlow Solutions</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" aria-label="Home">TechFlow</a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Portfolio</h1>
+            <p>Showcasing our best work and client success stories</p>
+        </div>
+    </header>
+
+    <section class="section portfolio-page-section">
+        <div class="container">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="cloud">Cloud Solutions</button>
+            </div>
+            <div class="portfolio-grid">
+                <article class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="images/portfolio-1.jpg" alt="E-Commerce Platform" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">E-Commerce Platform</h3>
+                            <p class="portfolio-category">Web Development</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Scalable e-commerce solution with advanced inventory management, payment integration, and analytics dashboard.</p>
+                        <div class="portfolio-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Fitness Mobile App</div>
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Fitness Mobile App</h3>
+                            <p class="portfolio-category">Mobile App</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Fitness Mobile App</h3>
+                        <p>Cross-platform fitness tracking app with workout plans, progress tracking, and social features.</p>
+                        <div class="portfolio-tags">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>iOS/Android</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="portfolio-item" data-category="cloud">
+                    <div class="portfolio-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Cloud Migration</div>
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Cloud Migration</h3>
+                            <p class="portfolio-category">Cloud Solutions</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Enterprise Cloud Migration</h3>
+                        <p>Complete migration of legacy systems to AWS with 40% cost reduction and improved scalability.</p>
+                        <div class="portfolio-tags">
+                            <span>AWS</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">SaaS Platform</div>
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">SaaS Platform</h3>
+                            <p class="portfolio-category">Web Development</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>SaaS Project Management</h3>
+                        <p>Comprehensive project management platform with real-time collaboration, task tracking, and reporting.</p>
+                        <div class="portfolio-tags">
+                            <span>Vue.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Banking App</div>
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Banking App</h3>
+                            <p class="portfolio-category">Mobile App</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Digital Banking App</h3>
+                        <p>Secure mobile banking application with biometric authentication, transaction history, and bill payments.</p>
+                        <div class="portfolio-tags">
+                            <span>Flutter</span>
+                            <span>Security</span>
+                            <span>iOS/Android</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); display: flex; align-items: center; justify-content: center; color: #0f172a; font-size: 1.5rem; font-weight: 600;">Healthcare Portal</div>
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Healthcare Portal</h3>
+                            <p class="portfolio-category">Web Development</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" aria-label="View project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Healthcare Patient Portal</h3>
+                        <p>HIPAA-compliant patient portal with appointment scheduling, medical records, and telemedicine features.</p>
+                        <div class="portfolio-tags">
+                            <span>Angular</span>
+                            <span>.NET</span>
+                            <span>HIPAA</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"TechFlow transformed our business operations. Their cloud migration saved us 40% on infrastructure costs while improving performance."</p>
+                    <div class="testimonial-author">
+                        <strong>John Smith</strong>
+                        <span>CEO, TechCorp</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"Outstanding work on our mobile app. The team was professional, responsive, and delivered beyond our expectations."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah Williams</strong>
+                        <span>Founder, FitLife</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>"The best development partner we've worked with. They understand our needs and deliver solutions that drive results."</p>
+                    <div class="testimonial-author">
+                        <strong>Michael Brown</strong>
+                        <span>CTO, InnovateCo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Have a Project in Mind?</h2>
+                <p>Let's bring your vision to life</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechFlow Solutions</h3>
+                    <p>Leading digital transformation company delivering innovative solutions since 2009.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="GitHub" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@techflow.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, San Francisco, CA 94105</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechFlow Solutions. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

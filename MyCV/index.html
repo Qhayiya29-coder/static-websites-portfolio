@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional CV and Portfolio Website - [YOUR FULL NAME]">
+    <meta name="keywords" content="CV, resume, portfolio, [YOUR PROFESSION], [YOUR SKILLS]">
+    <meta name="author" content="[YOUR FULL NAME]">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="[YOUR FULL NAME] - Professional CV">
+    <meta property="og:description" content="Professional CV and Portfolio of [YOUR FULL NAME]">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="[YOUR FULL NAME] - Professional CV">
+    <meta name="twitter:description" content="Professional CV and Portfolio">
+    
+    <title>[YOUR FULL NAME] | Professional CV & Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="#">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Google Fonts - Professional Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "[YOUR FULL NAME]",
+        "email": "[YOUR EMAIL ADDRESS]",
+        "telephone": "[YOUR PHONE NUMBER]",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "[YOUR CITY]",
+            "addressCountry": "[YOUR COUNTRY]"
+        },
+        "sameAs": [
+            "[YOUR LINKEDIN URL]",
+            "[YOUR GITHUB URL]"
+        ],
+        "jobTitle": "[YOUR JOB TITLE]",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "[YOUR COMPANY NAME]"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to Main Content Link (Accessibility) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home" aria-label="Home">[YOUR INITIALS]</a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero/Introduction Section -->
+    <header id="home" class="hero" role="banner">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image-wrapper">
+                    <div style="width: 100%; height: 100%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; font-weight: 700;">[YOUR INITIALS]</div>
+                </div>
+                <h1 class="hero-title">[YOUR FULL NAME]</h1>
+                <p class="hero-subtitle">[YOUR PROFESSIONAL HEADLINE]</p>
+                <p class="hero-tagline">[YOUR BRIEF TAGLINE OR VALUE PROPOSITION]</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Get In Touch
+                    </a>
+                    <a href="#" class="btn btn-secondary" id="download-cv">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="[YOUR LINKEDIN URL]" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-icon">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="[YOUR GITHUB URL]" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="[YOUR TWITTER URL]" target="_blank" rel="noopener noreferrer" aria-label="Twitter Profile" class="social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="mailto:[YOUR EMAIL ADDRESS]" aria-label="Email" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- About Me Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">
+                            [WRITE YOUR PERSONAL INTRODUCTION HERE - PARAGRAPH 1]
+                            <!-- TODO: Replace with your first paragraph describing who you are, your background, and current role -->
+                        </p>
+                        <p>
+                            [WRITE YOUR PERSONAL INTRODUCTION HERE - PARAGRAPH 2]
+                            <!-- TODO: Replace with your second paragraph describing your experience and expertise -->
+                        </p>
+                        <p>
+                            [WRITE YOUR PERSONAL INTRODUCTION HERE - PARAGRAPH 3]
+                            <!-- TODO: Replace with your third paragraph describing your passions, motivations, goals, and aspirations -->
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section id="contact-info" class="section contact-info-section">
+            <div class="container">
+                <h2 class="section-title">Contact Information</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-user" aria-hidden="true"></i>
+                        </div>
+                        <h3>Name</h3>
+                        <p>[YOUR FULL NAME]</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:[YOUR EMAIL ADDRESS]">[YOUR EMAIL ADDRESS]</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:[YOUR PHONE NUMBER]">[YOUR PHONE NUMBER]</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>[YOUR CITY, COUNTRY]</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p><a href="[YOUR LINKEDIN URL]" target="_blank" rel="noopener noreferrer">View Profile</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p><a href="[YOUR GITHUB URL]" target="_blank" rel="noopener noreferrer">View Profile</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Competencies Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">Skills & Competencies</h2>
+                
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-code"></i> Technical Skills
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">[Skill 1]</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">[Skill 2]</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">[Skill 3]</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">[Skill 4]</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-users"></i> Soft Skills
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">[Soft Skill 1]</span>
+                        <span class="skill-tag">[Soft Skill 2]</span>
+                        <span class="skill-tag">[Soft Skill 3]</span>
+                        <span class="skill-tag">[Soft Skill 4]</span>
+                        <span class="skill-tag">[Soft Skill 5]</span>
+                        <span class="skill-tag">[Soft Skill 6]</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Technologies -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-tools"></i> Tools & Technologies
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">[Tool 1]</span>
+                        <span class="skill-tag">[Tool 2]</span>
+                        <span class="skill-tag">[Tool 3]</span>
+                        <span class="skill-tag">[Tool 4]</span>
+                        <span class="skill-tag">[Tool 5]</span>
+                        <span class="skill-tag">[Tool 6]</span>
+                        <span class="skill-tag">[Tool 7]</span>
+                        <span class="skill-tag">[Tool 8]</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline">
+                    <!-- Education Entry 1 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>[DEGREE NAME]</h3>
+                                <span class="timeline-date">[START DATE] - [END DATE]</span>
+                            </div>
+                            <h4 class="timeline-institution">[INSTITUTION NAME]</h4>
+                            <p class="timeline-description">
+                                [BRIEF DESCRIPTION]
+                                <!-- TODO: Add description of your degree, key courses, achievements, GPA (if relevant) -->
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Education Entry 2 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>[DEGREE NAME]</h3>
+                                <span class="timeline-date">[START DATE] - [END DATE]</span>
+                            </div>
+                            <h4 class="timeline-institution">[INSTITUTION NAME]</h4>
+                            <p class="timeline-description">
+                                [BRIEF DESCRIPTION]
+                                <!-- TODO: Add description of your degree, key courses, achievements, GPA (if relevant) -->
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Add more education entries as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="timeline">
+                    <!-- Experience Entry 1 (Most Recent) -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>[JOB TITLE]</h3>
+                                <span class="timeline-date">[START DATE] - [END DATE or Present]</span>
+                            </div>
+                            <h4 class="timeline-institution">[COMPANY NAME]</h4>
+                            <div class="timeline-description">
+                                <p><strong>Key Responsibilities & Achievements:</strong></p>
+                                <ul>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 1]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 2]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 3]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 4]</li>
+                                </ul>
+                                <!-- TODO: Replace with your actual responsibilities and achievements -->
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Experience Entry 2 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>[JOB TITLE]</h3>
+                                <span class="timeline-date">[START DATE] - [END DATE]</span>
+                            </div>
+                            <h4 class="timeline-institution">[COMPANY NAME]</h4>
+                            <div class="timeline-description">
+                                <p><strong>Key Responsibilities & Achievements:</strong></p>
+                                <ul>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 1]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 2]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 3]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 4]</li>
+                                </ul>
+                                <!-- TODO: Replace with your actual responsibilities and achievements -->
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Experience Entry 3 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>[JOB TITLE]</h3>
+                                <span class="timeline-date">[START DATE] - [END DATE]</span>
+                            </div>
+                            <h4 class="timeline-institution">[COMPANY NAME]</h4>
+                            <div class="timeline-description">
+                                <p><strong>Key Responsibilities & Achievements:</strong></p>
+                                <ul>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 1]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 2]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 3]</li>
+                                    <li>[KEY RESPONSIBILITY OR ACHIEVEMENT 4]</li>
+                                </ul>
+                                <!-- TODO: Replace with your actual responsibilities and achievements -->
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Add more experience entries as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects/Portfolio Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Projects & Portfolio</h2>
+                <p class="section-subtitle">Showcasing my best work and achievements</p>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div style="width: 100%; height: 100%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Project 1</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project 1">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Project 1 Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">[Project Name 1]</h3>
+                            <p class="project-description">
+                                [Brief description of the project, technologies used, and key features]
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">[Technology 1]</span>
+                                <span class="project-tag">[Technology 2]</span>
+                                <span class="project-tag">[Technology 3]</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div style="width: 100%; height: 100%; background: var(--gradient-accent); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Project 2</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project 2">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Project 2 Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">[Project Name 2]</h3>
+                            <p class="project-description">
+                                [Brief description of the project, technologies used, and key features]
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">[Technology 1]</span>
+                                <span class="project-tag">[Technology 2]</span>
+                                <span class="project-tag">[Technology 3]</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: 600;">Project 3</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project 3">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Project 3 Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">[Project Name 3]</h3>
+                            <p class="project-description">
+                                [Brief description of the project, technologies used, and key features]
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">[Technology 1]</span>
+                                <span class="project-tag">[Technology 2]</span>
+                                <span class="project-tag">[Technology 3]</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Add more projects as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section (Optional) -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certifications-grid">
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>[Certification Name 1]</h3>
+                        <p class="certification-issuer">[Issuing Organization]</p>
+                        <p class="certification-date">[Date Earned]</p>
+                        <a href="#" class="certification-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                    </div>
+                    <div class="certification-card">
+                        <div class="certification-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>[Certification Name 2]</h3>
+                        <p class="certification-issuer">[Issuing Organization]</p>
+                        <p class="certification-date">[Date Earned]</p>
+                        <a href="#" class="certification-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                    </div>
+                    <!-- Add more certifications as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">I'd love to hear from you. Send me a message!</p>
+                <div class="contact-wrapper">
+                    <div class="contact-info-sidebar">
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:[YOUR EMAIL ADDRESS]">[YOUR EMAIL ADDRESS]</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:[YOUR PHONE NUMBER]">[YOUR PHONE NUMBER]</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>[YOUR CITY, COUNTRY]</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" aria-label="Contact form">
+                        <div class="form-group">
+                            <label for="name">Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="required">*</span></label>
+                            <input type="text" id="subject" name="subject" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>[YOUR FULL NAME]</h3>
+                    <p>Professional CV & Portfolio</p>
+                    <div class="social-links">
+                        <a href="[YOUR LINKEDIN URL]" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="[YOUR GITHUB URL]" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="[YOUR TWITTER URL]" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="mailto:[YOUR EMAIL ADDRESS]" aria-label="Email" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> [YOUR EMAIL ADDRESS]</li>
+                        <li><i class="fas fa-phone"></i> [YOUR PHONE NUMBER]</li>
+                        <li><i class="fas fa-map-marker-alt"></i> [YOUR CITY, COUNTRY]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2024</span> [YOUR FULL NAME]. All rights reserved.</p>
+                <p class="footer-note">Built with ❤️ for professional presentation</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript for interactivity -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Navigation Toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (navToggle && navMenu) {
+            navToggle.addEventListener('click', () => {
+                const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !isExpanded);
+                navMenu.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    navToggle.classList.remove('active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        // Smooth Scrolling with proper offset
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#' || !href) return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const offsetTop = target.offsetTop - 80; // Account for fixed navbar
+                    window.scrollTo({
+                        top: Math.max(0, offsetTop),
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Back to Top Button
+        const backToTop = document.querySelector('.back-to-top');
+        
+        if (backToTop) {
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            });
+
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Active Navigation Link on Scroll - Enhanced
+        const sections = document.querySelectorAll('section[id], header[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        function updateActiveNavLink() {
+            const scrollY = window.pageYOffset + 100; // Offset for better detection
+            
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop;
+                const sectionId = section.getAttribute('id');
+                const sectionBottom = sectionTop + sectionHeight;
+                
+                if (scrollY >= sectionTop && scrollY < sectionBottom) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+            
+            // Handle home section
+            if (scrollY < 100) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#home') {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        }
+        
+        window.addEventListener('scroll', updateActiveNavLink);
+        updateActiveNavLink(); // Initial call
+
+        // Form Submission
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // TODO: Integrate with form service (Formspree, Netlify Forms, etc.)
+                alert('Thank you for your message! I will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+
+        // Download CV Button
+        const downloadBtn = document.getElementById('download-cv');
+        if (downloadBtn) {
+            downloadBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                // TODO: Replace with actual PDF download link
+                // window.open('assets/files/your-cv.pdf', '_blank');
+                alert('CV download functionality - Add your PDF file and update the link in the HTML/JS');
+            });
+        }
+
+        // Animate skill bars on scroll - Enhanced
+        const skillObserverOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillProgress = entry.target.querySelector('.skill-progress');
+                    if (skillProgress && !entry.target.classList.contains('animated')) {
+                        entry.target.classList.add('animated');
+                        const width = skillProgress.style.width || skillProgress.getAttribute('data-width');
+                        skillProgress.style.width = '0%';
+                        skillProgress.setAttribute('data-width', width);
+                        setTimeout(() => {
+                            skillProgress.style.width = width;
+                        }, 200);
+                    }
+                }
+            });
+        }, skillObserverOptions);
+
+        document.querySelectorAll('.skill-item').forEach(item => {
+            skillObserver.observe(item);
+        });
+
+        // Fade in animations on scroll
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Apply fade animation to sections
+        document.querySelectorAll('.section > .container').forEach(container => {
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(20px)';
+            container.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            fadeObserver.observe(container);
+        });
+    </script>
+</body>
+</html>
